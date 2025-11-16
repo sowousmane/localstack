@@ -1,0 +1,13 @@
+# Ignorer les fichiers temporaires Python
+*.pyc
+__pycache__/
+
+# Ignorer ton environnement virtuel
+myvenv/
+
+# Ignorer les fichiers zip de Lambda si tu ne veux pas les pousser automatiquement
+*.zip
+
+# Ignorer d'autres fichiers locaux inutiles
+*.log
+main_copy*

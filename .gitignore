@@ -1,0 +1,55 @@
+
+volume/
+
+# -------------------
+# Terraform
+# -------------------
+# Dossier contenant les fichiers d'état locaux
+.terraform/
+# Fichier de lock
+.terraform.lock.hcl
+# Plan Terraform (optionnel)
+*.tfplan
+# Crash log
+crash.log
+
+# -------------------
+# Python
+# -------------------
+# Environnements virtuels
+myvenv/
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+# Logs
+*.log
+# Packages installés
+*.egg
+*.egg-info
+dist/
+build/
+
+# -------------------
+# Lambda / zip
+# -------------------
+# Fichiers zippés du code Lambda
+*.zip
+
+# -------------------
+# Système / IDE
+# -------------------
+# macOS
+.DS_Store
+# Linux
+*~
+# VSCode
+.vscode/
+# PyCharm
+.idea/
+
+# -------------------
+# Secrets locaux
+# -------------------
+.env
